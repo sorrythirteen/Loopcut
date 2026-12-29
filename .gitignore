@@ -1,0 +1,8 @@
+/bin/
+*.exe
+*.whl
+*.gz
+*.user
+.vs/
+.idea/
+Thumbs.db
